@@ -47,6 +47,7 @@ A hall effect sensor will track the passing of magnets attached along the inner 
 
 A linear encoder is connected to the main steering rack to measure the steering angle of the wheels with respect to the golf cart. This gives us information on the direction we will move in.
 
+The long-term goal of our project is to add cameras with computer vision to our object detection system.
 ***
 
 ### Mechanical
