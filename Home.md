@@ -24,6 +24,12 @@ On November 2nd, 2013 IGVC achieved its first milestone, autonomously controllin
 ### Mechanical
 
 ### Software
+
+### Safety
+During the design phase of the Autonomous Golf cart project, it was decided that certain safety systems were required. The primary safety system is an Emergency Stop Button (E-Stop), which cuts power to the DC motor when pressed. This allows for quick emergency stops.
+
+The second safety system is a “dead man switch” in the accelerator pedal of the golf cart. This switch requires a driver to be present and consciously depressing the pedal in order for the golf cart’s autonomous mode to be engaged.
+
 ***
 
 ## Meeting Times
