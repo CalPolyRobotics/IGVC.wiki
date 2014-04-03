@@ -15,11 +15,11 @@ On November 2nd, 2013 IGVC achieved its first milestone, autonomously controllin
 ***
 
 ## Sponsors
-* CPRC
+* **CPRC**
  * $1,000, tools, facilities, advice from senior members.
-* Cal Poly CP Connect
+* **Cal Poly CP Connect**
  * Provided $5000 grant.
-* Bay Area Circuits
+* **Bay Area Circuits**
  * Donated PCB fabrication services
 
 ***
