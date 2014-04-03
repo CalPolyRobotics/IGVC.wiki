@@ -21,7 +21,7 @@ On November 2nd, 2013 IGVC achieved its first milestone, autonomously controllin
  * $1,000, tools, facilities, advice from senior members.
 * **Cal Poly CP Connect**
  * Provided $5000 grant.
-* **Bay Area Circuits**
+* **[Bay Area Circuits](http://bayareacircuits.com/)**
  * Donated PCB fabrication services
 * **Maxbotix**
  * Discounted ultrasonic sensors
