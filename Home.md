@@ -24,43 +24,4 @@ Area-focused sections:
 
 ***
 
-## Goals
-* Saturday 11/16
- * Milestone 2: Navigate through two lines of cones.
- * Test speed controller
- * Collect calibration data from hall effect sensors
- * Refine code to handle turning based on sonar info to dodge obstacles.
- * Start sending commands to Arduino based on received sensor info
- * Control code on arduino needs to be ported to beagleboard
- * Fix steering mounting/connections
- * Start modeling AI decision tree/neural network/etc
-
-***
-
-## News
-* Saturday 11/09
- * Installed new keyswitch (Justin)
- * Completed breadboarding throttle controller (Zack, Alex W.)
- * Rewired throttle potentiometer in preparation for throttle controller (Alex, Kyle)
- * Completed SPI control interface for digital potentiometer (Gerik, Louie)
- * Recorded calibration data for linear encoder (Derek, Alex)
- * Improved ultrasonic sensor code performance (Randy, Gerik)
- * Added ultrasonic refresh rate monitoring (Randy, Gerik)
- * Began object detection and avoidance for side-mounted ultrasonic sensors (Louie, Eliot)
- * Began work on GUI (Jordan, Robert)
- * Began coding steering calculations (Drew)
- * Obtained and coded for motor driver for steering actuator (needs revision) (Kyle, Joe)
- * Mounted 80/20 rails on front and sides of vehicle. (Kyle, Eliot)
-* Saturday 11/2 
- * [Milestone 1 Demo Video](https://www.youtube.com/watch?v=q6NCcK1y2hc&feature=youtu.be)
- * Milestone 1 is done! 
- * Beaglebone to Arduino serial communication is working.
- * Beginning to work on steering controls. 
- * Beginning to work on AI logic.
-* Saturday 10/26 
- * We've accomplished the "prelude" to Milestone 1. Next week is the real thing
- * FNR Arduino interface circuitry is working and will be refined by next build day
-* Friday 10/25 
- * CPconnect proposal has been completed and turned in!
-
 ![](https://raw.github.com/jleija42/CPRC-IGVC/master/Images/justin%20kyle%20working.jpg)
