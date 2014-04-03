@@ -17,8 +17,6 @@ Area-focused sections:
 ***
 
 ## Meeting Times
-
-### Main Meeting Times
 * Thursday
  * General Design Meeting 6pm - 9pm @ Club room
 * Saturday
