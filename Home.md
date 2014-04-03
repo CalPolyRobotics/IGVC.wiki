@@ -10,6 +10,15 @@ The Autonomous Golf Cart Project was started in the spring of 2013 by Mechanical
 
 On November 2nd, 2013 IGVC achieved its first milestone, autonomously controlling throttle and forward/reverse via arduino microcontroller. Combined with a forward mounted sonar rangefinder allowed the golf cart to detect an object in front of it, stop, and reverse direction. 
 
+## Sponsors
+* CPRC
+**$1,000, tools, facilities, advice from senior members.
+* Cal Poly CP Connect
+** Provided $5000 grant.
+* Bay Area Circuits
+** Donated PCB fabrication services
+
+
 General sections:
 * [Meeting Times](https://github.com/jleija42/CPRC-IGVC/wiki#meeting-times)
 * [News](https://github.com/CalPolyRobotics/IGVC/wiki#news)
