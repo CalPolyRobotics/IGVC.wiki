@@ -5,10 +5,14 @@ Welcome to the CPRC-IGVC wiki!
 ## Summary
 The _Autonomous Golf Cart Project_, also known as the _Intelligent Ground Vehicle Collaboration_ or _IGVC_, is an academic project being developed as a part of the California Polytechnic University Robotics Club (CPRC). The goal of the IGVC is to create a fully autonomous golf cart capable of navigating around the Cal Poly campus. The IGVC golf cart is equipped with technologies such as LIDAR, stereoscopic camera vision, sonar rangefinders, GPS, hall effects, and various other sensors. IGVC is an ongoing project, with a completion goal of summer 2016.
 
+***
+
 ## History
 The Autonomous Golf Cart Project was started in the spring of 2013 by Mechanical Engineer Tim Jung and Computer Engineer Michael Roberts. The original team was composed of previous members of the Intelligent Ground Vehicle Competition team Ian Wilson, Eli Rodgers, Kyle Kruse, and Jordan Lin. The project received official recognition and funding from the Cal Poly Robotics Club in September 2013, and rapidly grew in size over the next academic quarter. 
 
 On November 2nd, 2013 IGVC achieved its first milestone, autonomously controlling throttle and forward/reverse via arduino microcontroller. Combined with a forward mounted sonar rangefinder allowed the golf cart to detect an object in front of it, stop, and reverse direction. 
+
+***
 
 ## Sponsors
 * CPRC
@@ -17,6 +21,8 @@ On November 2nd, 2013 IGVC achieved its first milestone, autonomously controllin
  * Provided $5000 grant.
 * Bay Area Circuits
  * Donated PCB fabrication services
+
+***
 
 ## Design Areas
 ### Electrical and Hardware
@@ -41,17 +47,21 @@ A hall effect sensor will track the passing of magnets attached along the inner 
 
 A linear encoder is connected to the main steering rack to measure the steering angle of the wheels with respect to the golf cart. This gives us information on the direction we will move in.
 
+***
+
 ### Mechanical
 The bumper is currently being designed to protect the rider and the LIDAR.  It will be designed for low speed crashes and will provide places for the front lights and sensors. Models involving a high density foams and spring system to dissipate energy in the event of a crash are being developed.  It will also use tube stock for the majority of the structure.
 
 The sonar sensors require a fixed direction for each test, but between tests they might need to be moved.  The sonar mounts were also designed to attach to a rail system on the bottom of the golf cart.  The sonar mounts allow the sonar to slide on the rail and rotate into place for each test.  They were laser cut from acrylic in the student machine shop and hand assembled.
 
+***
 
 ### Software
 The golf cart is controlled by a BeagleBoard xM and an ATmega2560 microcontroller. These two devices communicate with a custom protocol over a serial interface. The BeagleBoard runs a Robot Operating System (ROS) environment and is responsible for the AI. The BeagleBoard gets most of the data from the ATmega2560, but directly interfaces with the LIDAR, the IMU, and the GPS. 
 
 The ATmega is located on a separate PCB and is in charge of interfacing with most sensors and controllers. The ATmega runs a Real Time Operating System (RTOS) known as freeRTOS which allows for concurrent, thread based programming. The ATmega is programmed entirely in C.
 
+***
 
 ### Safety
 During the design phase of the Autonomous Golf cart project, it was decided that certain safety systems were required. The primary safety system is an Emergency Stop Button (E-Stop), which cuts power to the DC motor when pressed. This allows for quick emergency stops.
