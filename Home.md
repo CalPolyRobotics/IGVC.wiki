@@ -5,6 +5,8 @@ Welcome to the CPRC-IGVC wiki!
 ## Summary
 The _Autonomous Golf Cart Project_, also known as the _Intelligent Ground Vehicle Collaboration_ or _IGVC_, is an academic project being developed as a part of the California Polytechnic University Robotics Club (CPRC). The goal of the IGVC is to create a fully autonomous golf cart capable of navigating around the Cal Poly campus. The IGVC golf cart is equipped with technologies such as LIDAR, stereoscopic camera vision, sonar rangefinders, GPS, hall effects, and various other sensors. IGVC is an ongoing project, with a completion goal of summer 2016.
 
+[Milestone 1 Demo Video](https://www.youtube.com/watch?v=q6NCcK1y2hc&feature=youtu.be)
+
 ***
 
 ## History
@@ -21,6 +23,8 @@ On November 2nd, 2013 IGVC achieved its first milestone, autonomously controllin
  * Provided $5000 grant.
 * **Bay Area Circuits**
  * Donated PCB fabrication services
+* **Maxbotix**
+ * Discounted ultrasonic sensors
 
 ***
 
@@ -41,6 +45,8 @@ Additionally, the original golf cart did not have lighting so the team has retro
 The newly-designed main controller board of the IGVC will house the microcontroller unit, electrical controls, sensor interfaces, power systems, and communications. It will send sensor data and receive commands from the BeagleBoard xM and acts at the middleman between AI logic and electromechanical devices.
 
 #### Sensors
+The SICK LMS-111 LIDAR, a $5000 component, will be our primary object detection sensor. It will allow us to map the terrain in front of the golf cart, including moving objects.
+
 Sets of two sonar sensors are fitted onto the front, right, and left sides. Each sonar, activated one at a time, delivers an analog signal used to create a description of the golf cart’s immediate surroundings. This feature is used for activities that require avoiding collisions such as pedestrian detection and parking.
 
 A hall effect sensor will track the passing of magnets attached along the inner rim of the front wheel. By counting the number of magnets that have passed in a certain time period, the computer can calculate the the RPM of the wheels and speed of the vehicle.
