@@ -12,25 +12,18 @@ On November 2nd, 2013 IGVC achieved its first milestone, autonomously controllin
 
 ## Sponsors
 * CPRC
- *$1,000, tools, facilities, advice from senior members.
+ * $1,000, tools, facilities, advice from senior members.
 * Cal Poly CP Connect
  * Provided $5000 grant.
 * Bay Area Circuits
  * Donated PCB fabrication services
 
+## Design Areas
+### Electrical and Hardware
 
-General sections:
-* [Meeting Times](https://github.com/jleija42/CPRC-IGVC/wiki#meeting-times)
-* [News](https://github.com/CalPolyRobotics/IGVC/wiki#news)
-* [Member and Contact Info](https://github.com/jleija42/CPRC-IGVC/wiki/Member-and-Contact-Info)
+### Mechanical
 
-Area-focused sections:
-* [Electrical and Hardware](https://github.com/jleija42/CPRC-IGVC/wiki/Electrical-and-Hardware)
-* [Logic](https://github.com/jleija42/CPRC-IGVC/wiki/Logic)
-* [Mechanical](https://github.com/jleija42/CPRC-IGVC/wiki/Mechanical)
-* [Networking](https://github.com/jleija42/CPRC-IGVC/wiki/Networking)
-* [Sensors](https://github.com/jleija42/CPRC-IGVC/wiki/Sensors)
-
+### Software
 ***
 
 ## Meeting Times
