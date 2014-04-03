@@ -1,15 +1,11 @@
 Welcome to the CPRC-IGVC wiki!
-For editing permissions, contact Joe Leija - jleija@calpoly.edu
 
-![](https://raw.github.com/jleija42/CPRC-IGVC/master/Images/vehicle.jpg)
+![](https://raw.githubusercontent.com/CalPolyRobotics/IGVC/master/Images/vehicle.jpg)
 
 General sections:
 * [Meeting Times](https://github.com/jleija42/CPRC-IGVC/wiki#meeting-times)
 * [Goals](https://github.com/jleija42/CPRC-IGVC/wiki#goals)
 * [News](https://github.com/jleija42/CPRC-IGVC/wiki#news)
-* [Budget and Purchasing](https://github.com/jleija42/CPRC-IGVC/wiki/Budget-and-Purchasing)
-* [Input Ergonomics and Info Displays](https://github.com/jleija42/CPRC-IGVC/wiki/Input-Ergonomics-and-Info-Displays)
-* [Design Meeting Notes](https://github.com/jleija42/CPRC-IGVC/wiki/Design-meeting-notes)
 * [Member and Contact Info](https://github.com/jleija42/CPRC-IGVC/wiki/Member-and-Contact-Info)
 
 Area-focused sections:
