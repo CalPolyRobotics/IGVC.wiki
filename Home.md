@@ -4,7 +4,6 @@ Welcome to the CPRC-IGVC wiki!
 
 General sections:
 * [Meeting Times](https://github.com/jleija42/CPRC-IGVC/wiki#meeting-times)
-* [Goals](https://github.com/jleija42/CPRC-IGVC/wiki#goals)
 * [News](https://github.com/jleija42/CPRC-IGVC/wiki#news)
 * [Member and Contact Info](https://github.com/jleija42/CPRC-IGVC/wiki/Member-and-Contact-Info)
 
@@ -47,30 +46,6 @@ Area-focused sections:
  * Control code on arduino needs to be ported to beagleboard
  * Fix steering mounting/connections
  * Start modeling AI decision tree/neural network/etc
-
-**To be done: in order of importance**
-* General
- * **Talk to Hokuyo/ex-president about LIDAR**
- * Repaint spot areas of cart
-* Electrical and Hardware
- * Design display circuitry
- * Get board/display components
- * Get wiring info from sensors team
- * Get new battery cables (talk to the battery guys at AG)
- * Layout board
-* Logic
- * Write code for obstacle avoidance in Milestone 2 (drive between two lines)
- * Start brainstorming test cases/situations
-* Mechanical
- * Get new ball-and-socket joint
- * Get brakes
- * Get new engine hurrhurr
- * Front bumper design
- * Display panel dashboard
-* Networking
-* Sensors 
- * Research more on sensors (specifically RADAR)
- * Get new sonars 
 
 ***
 
