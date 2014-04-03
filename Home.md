@@ -4,7 +4,7 @@ Welcome to the CPRC-IGVC wiki!
 
 General sections:
 * [Meeting Times](https://github.com/jleija42/CPRC-IGVC/wiki#meeting-times)
-* [News](https://github.com/jleija42/CPRC-IGVC/wiki#news)
+* [News](https://github.com/CalPolyRobotics/IGVC/wiki#news)
 * [Member and Contact Info](https://github.com/jleija42/CPRC-IGVC/wiki/Member-and-Contact-Info)
 
 Area-focused sections:
