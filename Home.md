@@ -24,16 +24,6 @@ Area-focused sections:
 * Saturday
  * Build day 10am - 4pm @ Club room
 
-### Mini Build Times (Usually Justin and/or Kyle working but feel free to come)
-* Monday
- * 9am - 10am @ Club room
-* Wednesday
- * 9am - 10am @ Club room
- * 12pm - 2pm @ Club room
-* Friday
- * 9am - 10am @ Club room
- * 12pm - 2pm @ Club room
-
 ***
 
 ## Goals
