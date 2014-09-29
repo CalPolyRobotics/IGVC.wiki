@@ -25,11 +25,11 @@
  * Support hardware ISR
  * Support GPIO 30-90 ports 
 * Ease of use
-* hardware
- * easy to implement and  layout
-*Software 
- * Must have  Easy to use  Compiler support
- * must have Feasible  software libraries(should not require 40 lines to initiate an spi peripheral )
+ * hardware
+  * easy to implement and  layout
+ * Software 
+  * Must have  Easy to use  Compiler support
+  * must have Feasible  software libraries(should not require 40 lines to initiate an spi peripheral )
 
 ## Candidates
 
