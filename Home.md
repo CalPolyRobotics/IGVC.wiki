@@ -34,6 +34,8 @@ On November 2nd, 2013 IGVC achieved its first milestone, autonomously controllin
 The original golf cart electronics consisted of a proprietary EZGO motor controller, the electric drive motor, and accelerator pedal potentiometer. The gearshift mechanically reverses the current through the motor to change direction. The steering and brakes were completely mechanical. Three 12V marine batteries supplied power to the cart through a heavy-duty solenoid.
 
 #### New electronics
+* [New Controller board  ME507]
+
 The golf cart drive motor is a one horsepower, DC shunt motor controlled by an Alltrax Golf Cart Motor Controller. A 24V electric wheelchair motor has been coupled to a parallel steering column retrofitted to the steering rack. The motor is driven by a MOSFET H-bridge through the main board, and will allow the computer to electronically steer the vehicle. 
 
 The IGVC will eventually overhaul the braking system to install electronically-controlled, pneumatic brakes. The current brakes are old and not powerful enough to rapidly brake the vehicle. The primary barrier is lack of funding to obtain the parts necessary for the pneumatics. 
@@ -42,7 +44,7 @@ The original accelerator, a potentiometer linked to the pedal, is emulated by a 
 
 Additionally, the original golf cart did not have lighting so the team has retrofitted a blinker and headlight system to improve road safety and user experience.
 
-The newly-designed main controller board of the IGVC will house the microcontroller unit, electrical controls, sensor interfaces, power systems, and communications. It will send sensor data and receive commands from the BeagleBoard xM and acts at the middleman between AI logic and electromechanical devices.
+The newly-designed main controller board of the IGVC will house the micro controller unit, electrical controls, sensor interfaces, power systems, and communications. It will send sensor data and receive commands from the BeagleBoard xM and acts at the middleman between AI logic and electromechanical devices.
 
 #### Sensors
 The SICK LMS-111 LIDAR, a $5000 component, will be our primary object detection sensor. It will allow us to map the terrain in front of the golf cart, including moving objects.
