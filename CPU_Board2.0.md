@@ -36,7 +36,7 @@ CPU | Datasheet | Specs
 :-- | :--: | --:
 Atsam4 | foo  | foo
 Atmega 2560 | bar  | bar
-STMf4 | baz  | baz
+STMf4 ![](http://sigma.octopart.com/311020/image/STMicroelectronics-STM32F407IET6.jpg)| baz  | baz
   Tiva    | d | d
 TMS570LS0432![](http://www.ti.com/graphics/folders/partimages/TMS570LS0432.jpg) | d | d 
 ## Decision Matrix
