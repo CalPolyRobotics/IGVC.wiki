@@ -1,8 +1,35 @@
 # CPU Decision 
+   
 
 ## Block Description
+ The main processing core for the electronics control board.  Will take inputs from sensors and output to actuators. Input/output should happen in a timely manner and without missing sensor inputs.
 
 ## System Specs
+
+* Speed 
+ * 16MHz - 200 Mhz
+ * needs to support real time operation 
+ * FPU would be a plus
+* Safety
+ * needs to support real time operation 
+ * Lock Step protection would be a plus
+ * must have responsive peripheral 
+* Cost
+ * $3 - $15 easy to purchase
+ * Programming method needs to be feasible 
+* Flexibility- Needs to be a controller that has :
+ * 5-10 hardware timers
+ * 1-2 SPI peripherals
+ * 1-2 UART or USB 
+ * Must support a parallel bus communication protocol like  I2C, LIN, Can
+ * Support hardware ISR
+ * Support GPIO 30-90 ports 
+* Ease of use
+* hardware
+ * easy to implement and  layout
+*Software 
+ * Must have  Easy to use  Compiler support
+ * must have Feasible  software libraries(should not require 40 lines to initiate an spi peripheral )
 
 ## Candidates
 
