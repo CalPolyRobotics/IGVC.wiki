@@ -37,6 +37,8 @@ CPU | Datasheet | Specs
 Atsam4 | foo  | foo
 Atmega 2560 | bar  | bar
 STMf4 | baz  | baz
+  Tiva    | d | d
+hercule | d | d 
 ## Decision Matrix
 og | bird | cat
 :-- | :--: | --:
