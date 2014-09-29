@@ -38,7 +38,7 @@ Atsam4 | foo  | foo
 Atmega 2560 | bar  | bar
 STMf4 | baz  | baz
   Tiva    | d | d
-hercule | d | d 
+TMS570LS0432![](http://www.ti.com/graphics/folders/partimages/TMS570LS0432.jpg) | d | d 
 ## Decision Matrix
 og | bird | cat
 :-- | :--: | --:
