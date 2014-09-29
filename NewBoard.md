@@ -7,6 +7,6 @@
 * Flexibility:   The board should be able to support a wide range of IO and communication
 * Communication - Via ethernet or UART
 * Ease of use:
-** The board hardware should be easily routable and external IO and communication connectors should be easily usable.  
-** The board should be easy to program.  The old board code should be easily portable to the new board.
+ * The board hardware should be easily routable and external IO and communication connectors should be easily usable.  
+ * The board should be easy to program.  The old board code should be easily portable to the new board.
 	
