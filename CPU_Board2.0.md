@@ -32,8 +32,16 @@
   * must have Feasible  software libraries(should not require 40 lines to initiate an spi peripheral )
 
 ## Candidates
-
+CPU | Datasheet | Specs
+:-- | :--: | --:
+Atsam4 | foo  | foo
+Atmega 2560 | bar  | bar
+STMf4 | baz  | baz
 ## Decision Matrix
-
+og | bird | cat
+:-- | :--: | --:
+foo | foo  | foo
+bar | bar  | bar
+baz | baz  | baz
 
 ## Conclusion
