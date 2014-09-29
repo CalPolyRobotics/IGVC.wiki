@@ -9,4 +9,17 @@
 * Ease of use:
  * The board hardware should be easily routable and external IO and communication connectors should be easily usable.  
  * The board should be easy to program.  The old board code should be easily portable to the new board.
-	
+## High level System 
+
+![](http://i.imgur.com/fqgggvH.png) 
+
+* [CPU](CPU_Board2.0)
+* [Displacement Sensor](Displacement_board2.0)
+* [Steering Controller](Steering_board2.0)
+* [Low level object recognition](Sonar_board2.0)
+* [Temp](Temp_board2.0)
+* [Battery Monitor](Bat_board2.0)
+* [Wheel Sensor](Wheel_board2.0)
+* [lights](Light_board2.0)
+* [Communication](Comms_board2.0)
+* [FNR Controller](FNR_board2.0)
