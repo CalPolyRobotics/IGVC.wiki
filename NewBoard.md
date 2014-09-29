@@ -1,4 +1,4 @@
-# Me 507 - Cal Poly Robotics Club brand new controller board 
+# Me 507 - Cal Poly Robotics Club 2.0 controller board 
 
 ## Overall Specs
 * Safety:  The golf cart needs to maintain safe temperature envelopes for all important components. The golf cart must not hit any persons or objects.  The battery needs to notify the user when it is low on charge.
