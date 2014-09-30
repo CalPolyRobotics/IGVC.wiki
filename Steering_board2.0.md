@@ -4,8 +4,9 @@
 ## Block Description
  This board/chip will take in logic inputs from a microcontroller and output the correct voltages/current for a steering actuator.  The steering actuator is an already installed 24v 10A peak wheelchair motor attached in parallel to the existing steering system.
 ## Background
- The steering system is an Ackermann steering system.  It prevents wheel slippage by turning the wheels at different angles during a turn as shown in the figure below.
+ The steering system is an Ackermann steering system.  It prevents wheel slippage by turning the wheels at different angles during a turn as shown in the figure below.  We are using this model to implement a control system for steering our golf cart.
 ![](http://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Ackermann_turning.svg/1280px-Ackermann_turning.svg.png)
+ The model 
 ## System Specs
 
 * Speed:
