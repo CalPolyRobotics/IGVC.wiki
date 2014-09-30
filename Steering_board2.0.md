@@ -11,7 +11,7 @@
 ![](http://i.imgur.com/fcfHX5F.png)
 
  The model is based on the ackerman condition  cot(δo) − cot(δi)= w/l
-## System Specs
+## System Specs (motor controller board)
 
 * Speed:
  * updates fast enough to implement a control loop
