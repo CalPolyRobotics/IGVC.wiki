@@ -2,8 +2,10 @@
    
 
 ## Block Description
- This board/chip will take in logic inputs from a microcontroller and output the correct voltages/current for a steering actuator.
-
+ This board/chip will take in logic inputs from a microcontroller and output the correct voltages/current for a steering actuator.  The steering actuator is an already installed 24v 10A peak wheelchair motor attached in parallel to the existing steering system.
+## Background
+ The steering system is an Ackermann steering system.  It prevents wheel slippage by turning the wheels at different angles during a turn as shown in the figure below.
+![](http://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Ackermann_turning.svg/1280px-Ackermann_turning.svg.png)
 ## System Specs
 
 * Speed:
@@ -20,13 +22,5 @@
   * Takes PWM inputs from a microcontroller
  * Hardware:
   * Errors are easy to debug
-
-## Candidates
-## Decision Matrix
-og | bird | cat
-:-- | :--: | --:
-foo | foo  | foo
-bar | bar  | bar
-baz | baz  | baz
 
 ## Conclusion
