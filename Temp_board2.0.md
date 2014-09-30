@@ -17,6 +17,7 @@ Get accurate temperature measurements of important components (i.e. voltage regu
  * Thermistor
  * Resistive Tempurature Device (RTD)
  * Infared
+
 Sensor | Picture|Datasheet | Specs
 :-- |:--: |:--: | --:
 TMP36  | ![](https://cdn.sparkfun.com//assets/parts/4/1/8/8/10988-01.jpg) | [Datasheet](http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Sensors/Temp/TMP35_36_37.pdf)  | <ul> <li>Semiconductor Thermistor Operating Voltage:2.7-5.5V </li>$1.50 <li>TO-92</li> <li>Made By Analog Devices</li></ul>
