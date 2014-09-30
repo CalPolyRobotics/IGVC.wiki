@@ -10,7 +10,8 @@
 
 ![](http://i.imgur.com/fcfHX5F.png)
 
- The model is based on the ackerman condition  cot(δo) − cot(δi)= w/l
+ The model is based on the ackerman condition:  cot(δo) − cot(δi)= w/l.  We can then use those angles to get a single turn angle with:cot(δ)= (cot(δo) + cot(δi))/2.  We can use that to find the turn radius for the center of the golf cart around the mutual center of rotation:  R=sqrt((a2)^2
+![](http://www4a.wolframalpha.com/Calculate/MSP/MSP31891i31668af97605a0000019dib768fad7g4fi?MSPStoreType=image/gif&s=63&w=142.&h=28.)
 ## System Specs (motor controller board)
 
 * Speed:
