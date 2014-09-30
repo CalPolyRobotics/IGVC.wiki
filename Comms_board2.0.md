@@ -4,6 +4,7 @@
 ## Block Description
 
 ![](http://i.imgur.com/up3GV6F.png)
+
 In our overall design spec we want to focus on ease of use. For this design we plan on having two major forms of communication Ethernet and Serial UART. From our previous design we already have a working FTDI circuit therefore we will  keep that design for this revision. However, bellow we are going to explore various options to ensure that we can perform basic Ethernet communication.
 
 ## System Specs
