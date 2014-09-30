@@ -23,4 +23,5 @@
 * [Wheel Sensor](Wheel_board2.0)
 * [lights](Light_board2.0)
 * [Communication](Comms_board2.0)
+* [FPGA](FPGA_board2.0)
 * [FNR Controller](FNR_board2.0)
