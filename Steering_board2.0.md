@@ -6,8 +6,10 @@
 ![](http://i.imgur.com/w4hTaJs.jpg)
 ## Background
  The steering system is an Ackermann steering system.  It prevents wheel slippage by turning the wheels at different angles during a turn as shown in the figure below.  We are using this model to implement a control system for steering our golf cart.
+
 ![](http://i.imgur.com/fcfHX5F.png)
- The model is based on the ackerman condition  cot(δo) − cot(δi)= w/l
+
+The model is based on the ackerman condition  cot(δo) − cot(δi)= w/l
 ## System Specs
 
 * Speed:
