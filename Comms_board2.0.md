@@ -1,36 +1,24 @@
-# CPU Decision 
+# Communication Decision 
    
 
 ## Block Description
- The main processing core for the electronics control board.  Will take inputs from sensors and output to actuators. Input/output should happen in a timely manner and without missing sensor inputs.
+
+![](http://i.imgur.com/up3GV6F.png)
+In our overall design spec we want to focus on ease of use. For this design we plan on having two major forms of communication Ethernet and Serial UART. From our previous design we already have a working FTDI circuit thefore we will  keep that design for this revision. However, bellow we are going to explore various options to ensure that we can perform basic ethernet communication.
 
 ## System Specs
 
 * Speed 
- * 16MHz - 200 Mhz
- * needs to support real time operation 
- * FPU would be a plus
-* Safety
- * needs to support real time operation 
- * Lock Step protection would be a plus
- * must have responsive peripheral 
 * Cost
- * $3 - $15 easy to purchase
- * Programming method needs to be feasible 
-* Flexibility- Needs to be a controller that has :
- * 5-10 hardware timers
- * 1-2 SPI peripherals
- * 1-2 UART or USB 
- * Must support a parallel bus communication protocol like  I2C, LIN, Can
- * Support hardware ISR
- * Support GPIO 30-90 ports 
+ * $3 - $15 easy to purchase and does not require a lot of external componenents
 * Ease of use
  * hardware
-  * easy to implement and  layout
+  * Must not require a great deal of difficulty to implement
+  * Must have some form of power isolation
+  * Must conform to all the IEEE ethernet PHY specs
+  * Must have the MAC layer implement
  * Software 
-  * Must have  Easy to use  Compiler support
-  * must have Feasible  software libraries(should not require 40 lines to initiate an spi peripheral )
-
+  * Must have a working ethernet stack 
 ## Candidates
 CPU | Picture|Datasheet | Specs
 :-- |:--: |:--: | --:
