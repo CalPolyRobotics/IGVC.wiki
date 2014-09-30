@@ -5,18 +5,8 @@
  This sensor should sense the displacement of the wheel in order to see how far the wheel has traveled.  It will probably also be used for getting the speed of the golf cart.
 
 ## System Specs
-
-* Speed:
- * atleast 10x faster sample rate than the max rate of wheel spinning
-* Safety
- * Doesn't miss measurements
-* Cost
- * less than $1
-* Flexibility:
- * Easily replaceable
-* Ease of use:
- * Software:
-  * Easy to get measurements
- * Hardware:
-  * Circuit doesn't have too many components
-
+ * Range: 7-9 ticks/rotation
+ * Resolution: +- 45 degrees of rotation
+ * Accuracy: changes with rotational speed
+ * Data Rate: at least 10x faster than wheel rotation frequency
+ * Cost: free(already acquired)
