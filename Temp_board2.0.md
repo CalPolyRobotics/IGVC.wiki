@@ -1,7 +1,8 @@
 # Temperature Sensors
    
 
-## Block Description Get accurate temperature measurements of important components (i.e. voltage regulators, motor drivers, motors).  Get temperature measurements despite potential adverse conditions (i.e. inside battery, on the lower portions of a moving vehicle).
+## Block Description: 
+Get accurate temperature measurements of important components (i.e. voltage regulators, motor drivers, motors).  Get temperature measurements despite potential adverse conditions (i.e. inside battery, on the lower portions of a moving vehicle).
 
 ## System Specs
  * Range: -20 to at least 105 degrees C
