@@ -11,7 +11,7 @@
 * Safety
  * Doesn't miss measurements
 * Cost
- * less than $2
+ * less than $1
 * Flexibility:
  * Easily replaceable
 * Ease of use:
