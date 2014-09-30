@@ -2,7 +2,9 @@
    
 
 ## Block Description
- To ensure that we off  
+
+ Safety and Reliability are our major concern with the new design. Therefore to ensure that we never miss a measurement we are trying to push all our sampling to hardware. 
+
 ## System Specs
 
 * Speed 
