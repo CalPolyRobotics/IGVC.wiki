@@ -1,9 +1,8 @@
-# CPU Decision 
+# FPGA Decision 
    
 
 ## Block Description
- The main processing core for the electronics control board.  Will take inputs from sensors and output to actuators. Input/output should happen in a timely manner and without missing sensor inputs.
-
+ To ensure that we off  
 ## System Specs
 
 * Speed 
