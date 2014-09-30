@@ -20,12 +20,3 @@
  * Hardware:
   * Circuit doesn't have too many components
 
-## Candidates
-## Decision Matrix
-og | bird | cat
-:-- | :--: | --:
-foo | foo  | foo
-bar | bar  | bar
-baz | baz  | baz
-
-## Conclusion
