@@ -11,11 +11,13 @@ Get accurate temperature measurements of important components (i.e. voltage regu
  * Data Rate: at least 1 Hz
  * External Circuitry: preferably no extra components
  * Cost: less than $3/sensor
+
 ## Candidates
  * Thermocouple
  * Thermistor
  * Resistive Tempurature Device (RTD)
  * Infared
+
 ## Decision Matrix
 
 ## Conclusion
