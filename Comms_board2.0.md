@@ -19,8 +19,10 @@ In our overall design spec we want to focus on ease of use. For this design we p
   * Must have the MAC layer implement
  * Software 
   * Must have a working Ethernet stack 
+
 ## Candidates
-CPU | Picture|Datasheet | Specs
+
+ethernet | Picture| Datasheet | Specs
 :-- |:--: |:--: | --: 
  
 ## Decision Matrix
