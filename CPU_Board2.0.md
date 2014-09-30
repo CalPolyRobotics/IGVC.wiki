@@ -37,7 +37,7 @@ CPU | picture|Datasheet | Specs
 SAM4S ARM Cortex-M4  |![](http://www.atmel.com/Images/banner_sam4s.jpg) | f  | foo
 Atmega 2560 |  ![](http://www.atmel.com/Images/banner_megaavr.jpg)| bar  | bar
 STM32F407VGT6 | ![](http://sigma.octopart.com/311020/image/STMicroelectronics-STM32F407IET6.jpg) | baz  | baz
-  Tiva    | d | d
+  TM4C123GH6PM    | ![](http://www.ti.com/graphics/folders/partimages/TM4C123GH6PM.jpg) | d
 TMS570LS0432 | ![](http://www.ti.com/graphics/folders/partimages/TMS570LS0432.jpg) | d | d 
 ## Decision Matrix
 og | bird | cat
