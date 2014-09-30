@@ -34,9 +34,9 @@
 ## Candidates
 CPU | picture|Datasheet | Specs
 :-- |:--: |:--: | --:
-Atsam4 | | foo  | foo
+SAM4S ARM Cortex-M4  |![](http://www.atmel.com/Images/banner_sam4s.jpg) | f  | foo
 Atmega 2560 |  | bar  | bar
-STMf4 | ![](http://sigma.octopart.com/311020/image/STMicroelectronics-STM32F407IET6.jpg) | baz  | baz
+STM32F407VGT6 | ![](http://sigma.octopart.com/311020/image/STMicroelectronics-STM32F407IET6.jpg) | baz  | baz
   Tiva    | d | d
 TMS570LS0432 | ![](http://www.ti.com/graphics/folders/partimages/TMS570LS0432.jpg) | d | d 
 ## Decision Matrix
