@@ -21,9 +21,8 @@ In our overall design spec we want to focus on ease of use. For this design we p
   * Must have a working Ethernet stack 
 ## Candidates
 CPU | Picture|Datasheet | Specs
-:-- |:--: |:--: | --:
- | [Datasheet](http://datasheet.octopart.com/ATSAM4S16CA-AU-Atmel-datasheet-24967523.pdf)  | 
-Atmega 2560 |  ![](http://www.atmel.com/Images/banner_megaavr.jpg)| [Datasheet](http://datasheet.octopart.com/ATMEGA2560V8AU-Atmel-datasheet-24967521.pdf)  | <ul> <li>ATmega Series 8 MHz 256 KB Flash 8 KB SRAM 8-Bit Microcontroller - TQFP-100 - </li><li>$7.62 </li> <li>Made By Atmel</li></ul>
+:-- |:--: |:--: | --: 
+ 
 ## Decision Matrix
 Device | cost (X3) | speed (X3) | safty (X5) | Ease of use software (X4) | ease of use hardware (X4) | Sum
 :-- |:--: |:--: | --:|:-- |:--: |:--: | --:
