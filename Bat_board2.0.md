@@ -1,4 +1,4 @@
-# CPU Decision 
+# Battery Monitoring Circuit Decision 
    
 
 ## Block Description
