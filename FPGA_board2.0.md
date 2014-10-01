@@ -20,7 +20,7 @@ CPU | Picture|Datasheet | Specs
 :-- |:--: |:--: | --:
  
 ## Decision Matrix
-Device | speed (X3) | cost (X3) | size (X5) | Sum
+Device | speed | cost | size  | Sum
 :-- |:--: |:--: | --:|:-- |:--: |:--: | --:
 
 
