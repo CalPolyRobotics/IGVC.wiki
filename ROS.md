@@ -1,7 +1,9 @@
 ![](http://i.imgur.com/g1HpMAR.png)
 
-* Set up environment
-
+## Set up environment
+[click here to get started](setup_ros)
+## General Design 
+Each link should take you to a particular module and its description
 * Object Recognition Group
  * [Camera Node](ros_camera)
  * [Lidar Node](ros_lidar)
