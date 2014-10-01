@@ -25,5 +25,4 @@ Device | speed (X3) | cost (X3) | size (X5) | Sum
 
 
 ## Conclusion
-
-after careful consideration our final MCU choice will be the TMS5700432APZQQ1. This has an  80MHz r4. plenty of peripherals and is intended for  Real time automated applications. 
+ 
