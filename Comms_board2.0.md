@@ -9,7 +9,9 @@ In our overall design spec we want to focus on ease of use. For this design we p
 
 ## System Specs
 
+
 * Speed 
+10 Mbits - 100 Mbits 
 * Cost
  * $3 - $15 easy to purchase and does not require a lot of external components
 * Ease of use
