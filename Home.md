@@ -71,7 +71,7 @@ The golf cart is controlled by a BeagleBoard xM and an ATmega2560 microcontrolle
 The ATmega is located on a separate PCB and is in charge of interfacing with most sensors and controllers. The ATmega runs a Real Time Operating System (RTOS) known as freeRTOS which allows for concurrent, thread based programming. The ATmega is programmed entirely in C.
 
 * [RTOS Firmware](RTOS)
-* [ROS](NewBoard)
+* [ROS](ROS)
 
 ***
 
