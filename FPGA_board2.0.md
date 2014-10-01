@@ -12,7 +12,7 @@
 * Cost
  * $3 - $15 easy to purchase
  * Programming method needs to be feasible
-*Size
+* Size
  * Needs to have at lease 6000 logical gates 
 
 ## Candidates
