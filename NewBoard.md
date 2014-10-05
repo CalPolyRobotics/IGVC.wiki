@@ -37,7 +37,7 @@
 * [Battery  Block](FNR_schematics2.0)
 * [Temp Block](FNR_schematics2.0)
 * [Steering Block](FNR_schematics2.0)
-##  Inhouse procedure
+### Inhouse procedure
 * [BOM](FNR_schematics2.0)
 * [Schematics and layout rules](FNR_schematics2.0)
 
