@@ -25,6 +25,7 @@
 * [Communication](Comms_board2.0)
 * [FPGA](FPGA_board2.0)
 * [FNR Controller](FNR_board2.0)
+* [PM Controller](Pm_board2.0)
 
 ## Schematics Blocks
 * [MCU block](mcu_schematics2.0)
@@ -32,13 +33,13 @@
 * [Ethernet Block](Ethernet_schematics2.0)
 * [FPGA Block](FPGA_schematics2.0)
 * [Sensor Connectors](sensors_schematics2.0)
-* [Power management Block](sensors_schematics2.0)
+* [Power management Block](PM_schematics2.0)
 * [FNR Block](FNR_schematics2.0)
-* [Battery  Block](FNR_schematics2.0)
-* [Temp Block](FNR_schematics2.0)
-* [Steering Block](FNR_schematics2.0)
+* [Battery  Block](bat_schematics2.0)
+* [Temp Block](temp_schematics2.0)
+* [Steering Block](steer_schematics2.0)
 
 ### Inhouse procedure
 
-* [Schematics and layout rules](FNR_schematics2.0)
+* [Schematics and layout rules](rulesschematics2.0)
 
