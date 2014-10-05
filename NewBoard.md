@@ -39,6 +39,6 @@
 * [Steering Block](FNR_schematics2.0)
 
 ### Inhouse procedure
-* [BOM](FNR_schematics2.0)
+
 * [Schematics and layout rules](FNR_schematics2.0)
 
