@@ -1,11 +1,11 @@
-Generally it is recommenced to work with that latest LTS version of Ubuntu to do development. 
-[link to ubuntu](http://www.ubuntu.com/) all of my development was done in Ubuntu 14.1 LTS. You can run this in a virtual machine or you can  run this natively. 
+Generally it is recommended to work with that latest LTS version of Ubuntu to do development. 
+[Link to ubuntu](http://www.ubuntu.com/) 
+All of my development was done in Ubuntu 14.1 LTS. You can run this in a virtual machine or you can run this natively. 
 
 
-* open an terminal 
-`apt-get install git build-essentials `
+* Open a terminal 
+`sudo apt-get install git build-essential `
 
-* [click here](http://wiki.ros.org/indigo/Installation/Ubuntu)  to set up the ROS environment
- * make sure that you use the Ros-desktop
-
+* [Click here](http://wiki.ros.org/indigo/Installation/Ubuntu)  to set up the ROS environment
+ * Make sure that you use the Ros-desktop
 
