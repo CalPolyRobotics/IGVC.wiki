@@ -1,5 +1,7 @@
 Generally it is recommended to work with that latest LTS version of Ubuntu to do development. 
-[Link to ubuntu](http://www.ubuntu.com/) <div></div>
+<div></div>
+[Link to ubuntu](http://www.ubuntu.com/) 
+<div></div>
 All of my development was done in Ubuntu 14.1 LTS. You can run this in a virtual machine or you can run this natively. 
 
 
