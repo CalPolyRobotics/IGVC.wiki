@@ -27,7 +27,8 @@ In our overall design spec we want to focus on ease of use. For this design we p
 
 ethernet | Picture| Datasheet | Specs
 :-- |:--: |:--: | --: 
- 
+Wiznet W5100  | [Datasheet](http://cache.freescale.com/files/analog/doc/data_sheet/MM912_637D1.pdf)  | <ul> <li>Network Module with Mag Jack</li>$8.00 <li>80-LQFP</li> <li>Made By Wiznet</li></ul>
+KSZ8851SNL TR | [Datasheet](http://www.micrel.com/_PDF/Ethernet/datasheets/ksz8851snl_ds.pdf)  | <ul> <li>8-Channel ADC, 50-200 ksps - 16-TSSOP - </li><li>$3.11 </li> <li>Made By TI</li></ul> 
 ## Decision Matrix
 Device | cost (X3) | speed (X3) | safty (X5) | Ease of use software (X4) | ease of use hardware (X4) | Sum
 :-- |:--: |:--: | --:|:-- |:--: |:--: | --:
