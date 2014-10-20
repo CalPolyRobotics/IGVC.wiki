@@ -2,43 +2,22 @@
    
 
 ## Block Description
- The main processing core for the electronics control board.  Will take inputs from sensors and output to actuators. Input/output should happen in a timely manner and without missing sensor inputs.
+ The battery monitor circuit will monitor voltage, current and capacity of the battery.  It will also allow us to charge the batteries individually without changing the charger position.
 
 ## System Specs
-
-* Speed 
- * 16MHz - 200 Mhz
- * needs to support real time operation 
- * FPU would be a plus
-* Safety
- * needs to support real time operation 
- * Lock Step protection would be a plus
- * must have responsive peripheral 
-* Cost
- * $3 - $15 easy to purchase
- * Programming method needs to be feasible 
-* Flexibility- Needs to be a controller that has :
- * 5-10 hardware timers
- * 1-2 SPI peripherals
- * 1-2 UART or USB 
- * Must support a parallel bus communication protocol like  I2C, LIN, Can
- * Support hardware ISR
- * Support GPIO 30-90 ports 
-* Ease of use
- * hardware
-  * easy to implement and  layout
- * Software 
-  * Must have  Easy to use  Compiler support
-  * must have Feasible  software libraries(should not require 40 lines to initiate an spi peripheral )
+Range: * Voltage: 12-36V
+* Current: >12 Amp max
+* Capacity: 50-100 Ah
+* Battery Life: 
 
 ## Candidates
-CPU | Picture|Datasheet | Specs
-:-- |:--: |:--: | --:
-SAM4S ARM Cortex-M4  | ![](http://www.atmel.com/Images/banner_sam4s.jpg) | [Datasheet](http://datasheet.octopart.com/ATSAM4S16CA-AU-Atmel-datasheet-24967523.pdf)  | <ul> <li>SAM4S Series 120 MHz 1 MB Flash 128 kB SRAM 32-Bit Microcontroller - </li>$14 <li>LQFP-100</li> <li>Made By Atmel</li></ul>
-Atmega 2560 |  ![](http://www.atmel.com/Images/banner_megaavr.jpg)| [Datasheet](http://datasheet.octopart.com/ATMEGA2560V8AU-Atmel-datasheet-24967521.pdf)  | <ul> <li>ATmega Series 8 MHz 256 KB Flash 8 KB SRAM 8-Bit Microcontroller - TQFP-100 - </li><li>$7.62 </li> <li>Made By Atmel</li></ul>
-STM32F407VGT6 | ![](http://sigma.octopart.com/311020/image/STMicroelectronics-STM32F407IET6.jpg) | [Datasheet](http://datasheet.octopart.com/STM32F407VGT6-STMicroelectronics-datasheet-12357803.pdf)  |  <ul> <li>IC, MCU, 32BIT, 1MB FLASH, 100LQFP; Controller Family/Series:(ARM Cortex) STM32; Core Size:32bit; No. of I/O's:82; Supply Voltage Range:1.8V to 3.6v - TQFP-100 - </li><li>$12.45 </li> <li>Made By stm</li></ul>
-  TM4C123GH6PM    | ![](http://www.ti.com/graphics/folders/partimages/TM4C123GH6PM.jpg) | [Datasheet](http://octopart-clicks.com/click/hltrack?sig=0efbe93&at=physicalpart&hlid=16678116) | <ul> <li> Tiva C Series Microcontroller 64-LQFP -40 to 85 ARM M4 80 mhz</li><li>$9.09 </li> <li>Made By TI</li></ul>
-TMS5700432APZQQ1 | ![](http://sigma.octopart.com/31567191/image/Texas-Instruments-TMS5700432APZQQ1.jpg) | [Datasheet](http://octopart-clicks.com/click/hltrack?sig=0a479ea&at=physicalpart&hlid=16680537) | <ul> <li> 16- and 32-Bit RISC Flash Microcontroller  100-LQFP -40 to 85 ARM r4 80 mhz</li><li>$9.23 </li> <li>Made By TI</li></ul>  
+CPU | Datasheet | Specs
+:-- |:--: | --:
+MM912_637D1  | [Datasheet](http://cache.freescale.com/files/analog/doc/data_sheet/MM912_637D1.pdf)  | <ul> <li>SAM4S Series 120 MHz 1 MB Flash 128 kB SRAM 32-Bit Microcontroller - </li>$14 <li>LQFP-100</li> <li>Made By Atmel</li></ul>
+Atmega 2560 | [Datasheet](http://datasheet.octopart.com/ATMEGA2560V8AU-Atmel-datasheet-24967521.pdf)  | <ul> <li>ATmega Series 8 MHz 256 KB Flash 8 KB SRAM 8-Bit Microcontroller - TQFP-100 - </li><li>$7.62 </li> <li>Made By Atmel</li></ul>
+STM32F407VGT6 | [Datasheet](http://datasheet.octopart.com/STM32F407VGT6-STMicroelectronics-datasheet-12357803.pdf)  |  <ul> <li>IC, MCU, 32BIT, 1MB FLASH, 100LQFP; Controller Family/Series:(ARM Cortex) STM32; Core Size:32bit; No. of I/O's:82; Supply Voltage Range:1.8V to 3.6v - TQFP-100 - </li><li>$12.45 </li> <li>Made By stm</li></ul>
+  TM4C123GH6PM    | [Datasheet](http://octopart-clicks.com/click/hltrack?sig=0efbe93&at=physicalpart&hlid=16678116) | <ul> <li> Tiva C Series Microcontroller 64-LQFP -40 to 85 ARM M4 80 mhz</li><li>$9.09 </li> <li>Made By TI</li></ul>
+TMS5700432APZQQ1 | [Datasheet](http://octopart-clicks.com/click/hltrack?sig=0a479ea&at=physicalpart&hlid=16680537) | <ul> <li> 16- and 32-Bit RISC Flash Microcontroller  100-LQFP -40 to 85 ARM r4 80 mhz</li><li>$9.23 </li> <li>Made By TI</li></ul>  
 ## Decision Matrix
 Device | cost (X3) | speed (X3) | safty (X5) | Ease of use software (X4) | ease of use hardware (X4) | Sum
 :-- |:--: |:--: | --:|:-- |:--: |:--: | --:
