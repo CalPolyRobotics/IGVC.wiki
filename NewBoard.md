@@ -9,7 +9,8 @@
 * Ease of use:
  * The board hardware should be easily routable and external IO and communication connectors should be easily usable.  
  * The board should be easy to program.  The old board code should be easily portable to the new board.
-
+## Task diagram 
+![](http://i.imgur.com/76aHZj8.png)
 ## High level System 
 
 ![](http://i.imgur.com/fqgggvH.png) 
