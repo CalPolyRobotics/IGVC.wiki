@@ -83,8 +83,8 @@ The second safety system is a “dead man switch” in the accelerator pedal of 
 ***
 
 ## Meeting Times
-* Thursday
- * General Design Meeting 6pm - 9pm @ Club room
+* Wednesday
+ * General Design Meeting 6pm - 7pm @ Club room
 * Saturday
  * Build day 10am - 4pm @ Club room
 
